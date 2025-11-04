@@ -1,0 +1,32 @@
+/* CSS HEX */
+--barley-corn: #a88962;
+--quill-gray: #d7d6d4;
+--english-walnut: #423225;
+--coral-tree: #a97061;
+--sisal: #cec3b8;
+--coffee: #786755;
+--ironstone: #874940;
+--donkey-brown: #aa9485;
+--old-copper: #7d5130;
+
+/* SCSS HEX */
+$barley-corn: #a88962;
+$quill-gray: #d7d6d4;
+$english-walnut: #423225;
+$coral-tree: #a97061;
+$sisal: #cec3b8;
+$coffee: #786755;
+$ironstone: #874940;
+$donkey-brown: #aa9485;
+$old-copper: #7d5130;
+
+/* SCSS RGB */
+$barley-corn: rgba(168,137,98,1);
+$quill-gray: rgba(215,214,212,1);
+$english-walnut: rgba(66,50,37,1);
+$coral-tree: rgba(169,112,97,1);
+$sisal: rgba(206,195,184,1);
+$coffee: rgba(120,103,85,1);
+$ironstone: rgba(135,73,64,1);
+$donkey-brown: rgba(170,148,133,1);
+$old-copper: rgba(125,81,48,1);
